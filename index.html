@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Entrando na Mesa...</title>
+  <script>
+    // Cole aqui o link atual do seu túnel entre as aspas:
+    const linkFoundry = "https://subscribe-frequency-kids-debut.trycloudflare.com/join";
+
+    window.location.replace(linkFoundry);
+  </script>
+</head>
+<body style="background:#111; color:#eee; font-family:sans-serif; text-align:center; padding-top:20%;">
+  <p>Redirecionando para a mesa do Foundry VTT...</p>
+  <p><small>Se não abrir automaticamente, <a id="manual" href="#" style="color:#ff6400;">clique aqui</a>.</small></p>
+  <script>
+    document.getElementById("manual").href = linkFoundry;
+  </script>
+</body>
+</html>
