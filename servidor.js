@@ -12,7 +12,7 @@ const wss = new WebSocketServer({ noServer: true });
 function canal(cb) {
   if (!pc) return cb(new Error("Mesa fechada"));
   const id = randomUUID();
-  const t = setTimeout(() => { espera.delete(id); cb(new Error("O PC não respondeu")); }, 10000);
+  const t = setTimeout(() => { espera.delete(id); cb(new Error("O PC não respondeu")); }, 60000);
   espera.set(id, (s) => { clearTimeout(t); cb(null, s); });
   pc.send(id);
 }
