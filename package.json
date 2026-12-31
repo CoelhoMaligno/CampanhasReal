@@ -1,0 +1,2 @@
+{ "name": "mesa-retransmissor", "version": "1.0.0", "type": "module",
+  "scripts": { "start": "node servidor.js" }, "dependencies": { "ws": "^8.18.0" } }
